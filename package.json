@@ -1,4 +1,3 @@
-# Root package.json for running frontend and backend concurrently
 {
   "name": "ai-girlfriend-root",
   "version": "1.0.0",
